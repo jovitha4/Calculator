@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <center>
+        <br>
+        <h1 id="hi"> CALCULATOR </h1>
+    <div class="operator"><br>
+       <b> <input type="text" name="" id="info" readonly></b><br><br>
+        <hr style="border: 4px solid rgb(47, 255, 0);"><br>
+        <div id="keys" id="display">
+            <b><button onclick="check('+')" class="disp"> + </button>
+            <button onclick="check('9')"  class="disp"> 9 </button>
+            <button onclick="check('8')"  class="disp"> 8 </button>
+            <button onclick="check('7')"  class="disp"> 7 </button><br><br>
+            <button onclick="check('-')"  class="disp"> - </button>
+            <button onclick="check('6')"  class="disp"> 6 </button>
+            <button onclick="check('5')"  class="disp"> 5 </button>
+            <button onclick="check('4')"  class="disp"> 4 </button><br><br>
+            <button onclick="check('*')"  class="disp"> * </button>
+            <button onclick="check('3')"  class="disp"> 3 </button>
+            <button onclick="check('2')"  class="disp"> 2 </button>
+            <button onclick="check('1')"  class="disp"> 1 </button><br><br>
+            <button onclick="check('/')"  class="disp"> / </button>
+            <button onclick="check('0')"  class="disp"> 0 </button>
+            <button onclick="check('(')"  class="disp"> ( </button>
+            <button onclick="check(')')"  class="disp"> ) </button><br><br>
+            <button onclick="check('%')"  class="disp"> % </button>
+            <button onclick="check('.')"  class="disp"> . </button>
+            <button onclick="clearall()"  class="disp"> c </button>
+            <button onclick="calculate()"  class="disp"> = </button><br></b>
+        
+
+        </div>
+    </div>
+    <script src="calc.js"></script>
+    </center>
+</body>
+</html>
